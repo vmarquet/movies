@@ -19,6 +19,7 @@ Documentaires
 * Philippines : les petits forçats de l’or (2024) 🇵🇭 (Prix Albert Londres de l’audiovisuel)
 * Buy Now - The Shopping Conspiracy (2024, Netflix)
 * Dahomey (2024) 🇧🇯 (voir juste la 2e moitié avec les débats)
+* You can see everything (2026) ❤️
 
 
 #### bien sans plus
@@ -32,6 +33,7 @@ Documentaires
 * Death to 2020, Death to 2021, ... 🇺🇸 (par les auteurs de Black Mirror)
 * Cunk on Britain (2018) 🇬🇧
 * Cunk on Earth (2022) ❤️
+* Cunk on Cinema (2026)
 
 
 ### animalier
