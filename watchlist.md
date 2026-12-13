@@ -29,7 +29,6 @@
 * NYT Sundance https://archive.is/T4rrt
 * L'Abandon
 * Digger (Tom Cruise, Inarritu)
-* La Bola Negra
 * The Only Living Pickpocket In New York
 * https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043221.html si tu penses bien
 * Les Fleurs du manguier +++
@@ -92,7 +91,6 @@
 * https://www.rottentomatoes.com/m/a_useful_ghost
 * https://www.rottentomatoes.com/m/hard_truths 95%-82
 * https://www.rottentomatoes.com/m/black_bag 90-70
-* Hiver à Sokcho (3.9)
 * https://www.rottentomatoes.com/m/presence_2024 (Steven Soderbergh) 88%
 * On ira (4.3)
 * https://www.rottentomatoes.com/m/sovereign
@@ -409,6 +407,7 @@
 ### 2003
 
 * https://www.rottentomatoes.com/m/the_return 93%
+* https://www.rottentomatoes.com/m/monster
 * https://www.rottentomatoes.com/m/facing_windows ?
 
 
@@ -509,6 +508,7 @@
 * Indochine
 * https://www.rottentomatoes.com/m/mississippi_masala 92-64%
 * https://www.rottentomatoes.com/m/light_sleeper 87-65%
+* https://www.rottentomatoes.com/m/muppet_christmas_carol
 
 
 ### 1991

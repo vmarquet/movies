@@ -205,7 +205,8 @@ _Les meilleurs, ceux qui sortent du lot et que j'ai beaucoup aimé, sont marqué
 * Tony ❤️
 * The Invite
 * The Drama
-* The Incomer
+* The Incomer 🇬🇧
+* La bola negra 🇪🇸
 * Tenzing
 * Primetime (Robert Pattinson)
     * > ❝ There used to be a pillory in every civilized town. Now there's a television in every home. And I'm on it. ❞
@@ -221,6 +222,7 @@ _Les meilleurs, ceux qui sortent du lot et que j'ai beaucoup aimé, sont marqué
 Français:
 
 * Juste une illusion (Nakache & Toledano) ❤️
+* Un bon petit soldat ❤️
 * L'Affaire Marie-Claire
 * La Bataille de Gaulle ☨ #Histoire #ww2
 * De la Comédie Française
@@ -251,6 +253,7 @@ Français:
 * La Femme qui en savait trop (The Witness) 🇮🇷
 * Hamnet
 * Bob Trevino Likes It
+* Hiver à Sokcho 🇰🇷
 * Rental Family 🇯🇵
 * Is This Thing On? 🎤
 * En première ligne 🇨🇭 🏥
@@ -578,7 +581,7 @@ Français:
 * Le Nom de la Terre
 * La Vie Scolaire #film-scolaire
 * La Belle Époque (Nicolas Bedos, Daniel Auteuil, Guillaume Canet)
-* bof: Le Daim (Quentin Dupieux), Les Misérables, Camille (Boris Lojkine) 🇨🇫, Liberté (Albert Serra) 🎥 🌿, Celle que vous croyez
+* bof: Le Daim (Quentin Dupieux), Les Misérables, Camille (Boris Lojkine) 🇨🇫, Liberté (Albert Serra) 🎥 🌿, Celle que vous croyez, ~~Sibyl~~
 
 [Cannes 2019 - toutes les notes télérama](https://www.telerama.fr/festival-de-cannes/2019/cannes-2019-voici-le-programme-des-films-en-competition,n6238497.php)
 
@@ -1925,6 +1928,7 @@ Français:
 
 * West Side Story 🏆 ❤️ 🎵
 * L'Année dernière à Marienbad (Alain Resnais) 🦁 🎥 : très beau mais intrigue poussive
+* Un taxi pour Tobrouk
 * Lola (Jacques Demy) 🎥 [📰](https://www.telerama.fr/cinema/films/lola,9759.php)
 
 
