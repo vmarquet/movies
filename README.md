@@ -213,6 +213,7 @@ _Les meilleurs, ceux qui sortent du lot et que j'ai beaucoup aimé, sont marqué
 * Pressure #Histoire #ww2
 * Send help 🏝️ 🍿
 * Backrooms
+* Fjord 🇳🇴 🌿
 * Good Luck, Have Fun, Don't Die 🍿
 * Project Hail Mary 🍿 #sf
 * The Devil Wears Prada 2
@@ -237,6 +238,7 @@ Français:
 * Sirāt 🌿
 * Train Dreams
 * Marty Supreme 🏓
+* Le temps des moissons 🇨🇳
 * A Little Prayer
 * One of Them Days #comédie
 * Highest 2 Lowest (Spike Lee)

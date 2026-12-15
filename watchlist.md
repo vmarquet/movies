@@ -16,6 +16,7 @@
 * https://editorial.rottentomatoes.com/guide/best-christmas-movies/
 * https://editorial.rottentomatoes.com/guide/movies-certified-fresh-verified-hot/
 * https://editorial.rottentomatoes.com/guide/best-romantic-comedies-of-all-time/
+* https://www.visualcapitalist.com/ranked-the-best-vs-biggest-christmas-movies-ever/
 
 
 ### Shortlist
@@ -26,6 +27,7 @@
 
 ### 2026
 
+* https://www.bbc.com/culture/article/20260409-the-best-films-of-2026
 * NYT Sundance https://archive.is/T4rrt
 * L'Abandon
 * Digger (Tom Cruise, Inarritu)
@@ -33,7 +35,6 @@
 * https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043221.html si tu penses bien
 * Les Fleurs du manguier +++
 * Notre Salut +++
-* Fjord +++
 * Soudain +++
 * https://www.rottentomatoes.com/m/the_history_of_concrete
 * https://www.rottentomatoes.com/m/josephine
@@ -72,7 +73,6 @@
 * https://www.bbc.com/culture/article/20251126-12-of-the-best-films-to-watch-this-december
 * https://archive.is/XmCZt NYT best films 2025
 * The Furious https://www.rottentomatoes.com/m/the_furious_2025 95+ 🇭🇰
-* https://vod.arte.tv/detail/le-temps-des-moissons
 * https://www.rottentomatoes.com/m/roofman 85%
 * https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019380.html l'étranger
 * https://www.rottentomatoes.com/m/islands_2025
@@ -259,6 +259,7 @@
 
 ### 2019
 
+* https://www.rottentomatoes.com/m/klaus ++++ (film de noel)
 * https://www.rottentomatoes.com/m/a_beautiful_day_in_the_neighborhood 92%
 * Le Chant de la forêt TTT 🇧🇷
 * https://www.telerama.fr/cinema/films/a-dark-dark-man,n6619061.php 🇰🇿
@@ -363,6 +364,7 @@
 * https://vodkaster.telerama.fr/films/ulzhan/48115 🇰🇿
 * https://www.telerama.fr/cinema/films/vincere,391336.php
 * https://www.rottentomatoes.com/m/looking_for_eric (Ken Loach) 78%
+* https://www.allocine.fr/film/fichefilm_gen_cfilm=137722.html non ma fille tu n'iras pas danser TTTT
 * Max et les Maximonstres
 
 
@@ -406,6 +408,7 @@
 
 ### 2003
 
+* https://www.rottentomatoes.com/m/tokyo_godfathers ++++ (film de noel)
 * https://www.rottentomatoes.com/m/the_return 93%
 * https://www.rottentomatoes.com/m/monster
 * https://www.rottentomatoes.com/m/facing_windows ?
