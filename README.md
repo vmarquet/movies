@@ -206,6 +206,7 @@ _Les meilleurs, ceux qui sortent du lot et que j'ai beaucoup aimé, sont marqué
 * The Invite
 * The Drama
 * The Incomer 🇬🇧
+* The Only Living Pickpocket in New York (John Turturro)
 * La bola negra 🇪🇸
 * Tenzing
 * Primetime (Robert Pattinson)
@@ -214,7 +215,9 @@ _Les meilleurs, ceux qui sortent du lot et que j'ai beaucoup aimé, sont marqué
 * Send help 🏝️ 🍿
 * Backrooms
 * Fjord 🇳🇴 🌿
+* Soudain 🇫🇷🇯🇵
 * Good Luck, Have Fun, Don't Die 🍿
+* Paper Tiger (James Gray)
 * Project Hail Mary 🍿 #sf
 * The Devil Wears Prada 2
 * Coyote vs ACME
@@ -224,6 +227,7 @@ Français:
 
 * Juste une illusion (Nakache & Toledano) ❤️
 * Un bon petit soldat ❤️
+* La Gradiva
 * L'Affaire Marie-Claire
 * La Bataille de Gaulle ☨ #Histoire #ww2
 * De la Comédie Française

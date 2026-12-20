@@ -31,11 +31,9 @@
 * NYT Sundance https://archive.is/T4rrt
 * L'Abandon
 * Digger (Tom Cruise, Inarritu)
-* The Only Living Pickpocket In New York
 * https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043221.html si tu penses bien
 * Les Fleurs du manguier +++
 * Notre Salut +++
-* Soudain +++
 * https://www.rottentomatoes.com/m/the_history_of_concrete
 * https://www.rottentomatoes.com/m/josephine
 * https://www.rottentomatoes.com/m/never_after_dark
