@@ -31,8 +31,9 @@
 ### 2026
 
 * https://www.bbc.com/culture/article/20260409-the-best-films-of-2026
+* https://www.lemonde.fr/les-decodeurs/article/2026/12/29/les-films-preferes-des-lecteurs-du-monde-en-2026_6826285_4355770.html
 * NYT Sundance https://archive.is/T4rrt
-* L'Abandon
+* https://www.lemonde.fr/culture/article/2026/12/29/9-temples-vers-le-ciel-en-thailande-un-voyage-familial-presque-ordinaire-au-c-ur-du-sacre_6826291_3246.html 🇹🇭
 * https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043221.html si tu penses bien
 * Les Fleurs du manguier +++
 * Notre Salut +++
