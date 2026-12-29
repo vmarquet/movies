@@ -23,6 +23,9 @@
 
 * https://www.rottentomatoes.com/m/son_of_monarchs
 * https://www.rottentomatoes.com/m/north_of_normal
+* On ira
+* La Frappe
+* Les Braves
 
 
 ### 2026
@@ -30,10 +33,11 @@
 * https://www.bbc.com/culture/article/20260409-the-best-films-of-2026
 * NYT Sundance https://archive.is/T4rrt
 * L'Abandon
-* Digger (Tom Cruise, Inarritu)
 * https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043221.html si tu penses bien
 * Les Fleurs du manguier +++
 * Notre Salut +++
+* https://www.rottentomatoes.com/m/wild_horse_nine
+* https://www.rottentomatoes.com/m/ray_gunn
 * https://www.rottentomatoes.com/m/the_history_of_concrete
 * https://www.rottentomatoes.com/m/josephine
 * https://www.rottentomatoes.com/m/never_after_dark
@@ -45,7 +49,6 @@
 * https://www.rottentomatoes.com/m/fatherland_2026
 * https://www.rottentomatoes.com/m/possible_love
 * https://www.rottentomatoes.com/m/the_rivals_of_amziah_king
-* https://www.rottentomatoes.com/m/wild_horse_nine
 * https://www.rottentomatoes.com/m/finding_emily
 * https://www.rottentomatoes.com/m/wildwood
 * https://www.rottentomatoes.com/m/angh

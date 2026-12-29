@@ -205,6 +205,8 @@ _Les meilleurs, ceux qui sortent du lot et que j'ai beaucoup aimé, sont marqué
 * Tony ❤️
 * The Invite
 * The Drama
+* Digger (Iñárritu)
+* Club Kid
 * The Incomer 🇬🇧
 * The Only Living Pickpocket in New York (John Turturro)
 * La bola negra 🇪🇸
@@ -227,7 +229,7 @@ Français:
 
 * Juste une illusion (Nakache & Toledano) ❤️
 * Un bon petit soldat ❤️
-* La Gradiva
+* La Gradiva ❤️
 * L'Affaire Marie-Claire
 * La Bataille de Gaulle ☨ #Histoire #ww2
 * De la Comédie Française
